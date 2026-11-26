@@ -1,5 +1,8 @@
 # Ψ-Weighted Expert Models on BUSI（U-KAN）
 
+**BUSI 的 Ψ 加權實驗分成兩個模型：psi-weighted-ukan（U-KAN，本倉庫）｜[psi-weighted-hsam](https://github.com/OwenWu930302/psi-weighted-hsam)（H-SAM，SAM 類）**
+討論用的追加實驗（資料增強、Dropout、失敗診斷）：[psi-discussion/busi](https://github.com/OwenWu930302/psi-discussion/tree/main/busi)
+
 **把 [psi-weighted-nnunet](https://github.com/OwenWu930302/psi-weighted-nnunet) 的 Ψ 加權專家流程，套用到 BUSI 乳房超音波腫瘤分割與 U-KAN（AAAI 2025）模型。**
 
 Ψ 的定義、proxy 篩選、加權清單規則、加權 loss 公式，全部沿用 psi-weighted-nnunet；
